@@ -48,6 +48,12 @@
 | **Google AI Essentials (5 Courses)** | Google ผ่าน Coursera | 18 กันยายน 2568 | Introduction to AI, Maximize Productivity With AI Tools, Discover the Art of Prompting, Use AI Responsibly, Stay Ahead of the AI Curve |
 | **Google Prompting Essentials (4 Courses)** | Google ผ่าน Coursera | 18 กันยายน 2568 | Start Writing Prompts like a Pro, Design Prompts for Everyday Work Tasks, Speed Up Data Analysis and Presentation Building, Use AI as a Creative or Expert Partner |
 
+#### 🖼️ ภาพใบประกาศนียบัตร
+
+| เทคโนโลยีฮาร์ดแวร์และซอฟต์แวร์ระบบ (Thai MOOC) | Google AI Essentials (Coursera) | Google Prompting Essentials (Coursera) |
+| :---: | :---: | :---: |
+| <img src="./cert-thaimooc.jpg" width="260" alt="Thai MOOC Certificate" /> | <img src="./cert-google-ai.jpg" width="260" alt="Google AI Essentials Certificate" /> | <img src="./cert-google-prompting.jpg" width="260" alt="Google Prompting Essentials Certificate" /> |
+
 ---
 
 ### 📊 GitHub Stats
