@@ -52,15 +52,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=68219010030-design&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=68219010030-design&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ### 📞 Contact Me (ช่องทางการติดต่อ)
 
 - 📱 **โทรศัพท์:** [062-383-7483](tel:0623837483)
