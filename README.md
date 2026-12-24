@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.jpg" width="100%" alt="Phattanaphon Kaewbamrung Banner" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Phattanaphon Kaewbamrung (Beam)</h1>
 <h3 align="center">พัฒนพล แก้วบำรุง | นักเรียน ปวช. สาขาเทคโนโลยีสารสนเทศ จากกระบี่ 🇹🇭</h3>
 
