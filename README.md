@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./banner.jpg" width="100%" alt="Phattanaphon Kaewbamrung Banner" />
-</p>
-
 <h1 align="center">Hi 👋, I'm Phattanaphon Kaewbamrung (Beam)</h1>
 <h3 align="center">พัฒนพล แก้วบำรุง | นักเรียน ปวช. สาขาเทคโนโลยีสารสนเทศ จากกระบี่ 🇹🇭</h3>
 
@@ -52,7 +48,7 @@
 
 | เทคโนโลยีฮาร์ดแวร์และซอฟต์แวร์ระบบ (Thai MOOC) | Google AI Essentials (Coursera) | Google Prompting Essentials (Coursera) |
 | :---: | :---: | :---: |
-| <img src="./cert-thaimooc.jpg" width="260" alt="Thai MOOC Certificate" /> | <img src="./cert-google-ai.jpg" width="260" alt="Google AI Essentials Certificate" /> | <img src="./cert-google-prompting.jpg" width="260" alt="Google Prompting Essentials Certificate" /> |
+| <img src="./Screenshot_20261224_100807_Google.jpg" width="260" alt="Thai MOOC Certificate" /> | <img src="./Screenshot_20261224_100831_Google.jpg" width="260" alt="Google AI Essentials Certificate" /> | <img src="./Screenshot_20261224_100855_Google.jpg" width="260" alt="Google Prompting Essentials Certificate" /> |
 
 ---
 
